@@ -40,6 +40,7 @@ public class ImageController {
     private ImageRepository imageRepository;
 
     // Subir una imagen sin asociarla a una persona
+    @CrossOrigin(origins = "*", allowedHeaders = "*", methods = { RequestMethod.POST }) // Permite POST
     @PostMapping("/upload")
     public ResponseEntity<String> uploadImage(@RequestParam("file") MultipartFile file, @RequestPart("metadata") MetadataDTO metadata) {
         try {
