@@ -34,7 +34,6 @@ import org.springframework.web.multipart.MultipartFile;
 
 @RestController
 @RequestMapping("/api/v1")
-@CrossOrigin(origins = "**") // Agregar esta anotación
 public class ImageController {
 
     @Autowired
