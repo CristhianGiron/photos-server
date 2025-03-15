@@ -134,7 +134,7 @@ public class ImageController {
         List<Object> images = imagePage.getContent().stream()
             .filter(image -> image.getExternal_id() != null)
             .map(image -> new Object() {
-                public final String src = "http://photos-server-production.up.railway.app/api/v1/images/" + image.getExternal_id();
+                public final String src = "https://photos-server-production.up.railway.app/api/v1/images/" + image.getExternal_id();
                 public final String title = image.getFilename();
                 public final int width = image.getWidth();
                 public final int height = image.getHeight();
