@@ -130,7 +130,7 @@ public class ImageController {
 
         Pageable pageable = PageRequest.of(page - 1, per_page);
         Page<Image> imagePage = imageRepository.findAll(pageable);
-
+//
         List<Object> images = imagePage.getContent().stream()
             .filter(image -> image.getExternal_id() != null)
             .map(image -> new Object() {
