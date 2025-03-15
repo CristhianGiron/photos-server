@@ -46,6 +46,8 @@ public class ImageController {
             if (file.isEmpty()) {
                 return ResponseEntity.status(HttpStatus.BAD_REQUEST).body("El archivo no puede estar vacío.");
             }
+            System.out.println("Método recibido: POST"); // 👈 Verifica si esto se imprime
+    
 
             // Leer bytes de la imagen
             byte[] imageData = file.getBytes();
