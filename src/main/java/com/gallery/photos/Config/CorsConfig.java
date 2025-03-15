@@ -15,7 +15,7 @@ public class CorsConfig {
     public CorsFilter corsFilter() {
         CorsConfiguration config = new CorsConfiguration();
         config.setAllowedOrigins(List.of("*")); // Permite cualquier origen
-        config.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "OPTIONS")); // Métodos permitidos
+        config.setAllowedMethods(List.of("*")); // Métodos permitidos
         config.setAllowedHeaders(List.of("*")); // Permite todos los encabezados
         config.setAllowCredentials(false); // No usa credenciales (debe ser `false` si `*` está en `allowedOrigins`)
 
