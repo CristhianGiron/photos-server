@@ -2,23 +2,15 @@ package com.gallery.photos.modelo;
 
 import java.util.List;
 
+import lombok.Getter;
+import lombok.Setter;
+
+@Getter
+@Setter
 public class MetadataDTO {
     private String author;
     private List<String> tags;
-
-    public String getAuthor() {
-        return author;
-    }
-
-    public void setAuthor(String author) {
-        this.author = author;
-    }
-
-    public List<String> getTags() {
-        return tags;
-    }
-
-    public void setTags(List<String> tags) {
-        this.tags = tags;
-    }
+    private int views;
+    private int downloads;
+    private int likes;
 }
